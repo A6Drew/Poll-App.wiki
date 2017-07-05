@@ -49,6 +49,7 @@ They will be able to post a poll for others to interact with (can be private to 
 - Pages for each category of poll you select
 - Private polls page 
 - Create a poll page
+- Login Page
 
 
 #### External services
