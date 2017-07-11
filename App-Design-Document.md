@@ -23,17 +23,17 @@ Welcome to the Should-I- wiki!
 #### Objective
 [explain the goal of the app]
 
-To allow friends and family to connect and share each other's opinions.
+The goal of this app is to allow friends and family to connect through sharing their opinions with each other. Additionally, this app allows friends and family to collectively agree on their next outing whether it be choosing a movie/restaurant/or next vacation. 
 
 #### Audience
 [who is this app targeting?]
 
-Teenagers/Young adults 
+Teenagers/young adults that want to like to gather other opinions before deciding.
 
 #### Experience
 [how will your users interact with this app?]
 
-They will be able to post a poll for others to interact with (can be private to only certain people or public). When creating the poll you can only create two options and can include text as well as images. Can view other polls (either public ones or only private ones) and can vote and comment on one of the options. Polls will be categorized according to the category of the poll (e.g. movies/food). 
+First users will create an account or login. Followed by that they will be greeted with a feed page of all the lasted polls posted by their friends and family. Friends can be added by searching up their phone number. They will be able to vote on each poll and see the results of the poll so far and choose to be notified when the poll ends. On the left will be a nav bar that will give them the option to view polls based on category as well as the option to sign out and create a new poll. If the user choose to create a new poll they will be given the option to post 2-3 options, set an expiration time, category/tags, and post images if they so choose. 
 
 
 [Back to top ^](#)
@@ -47,9 +47,10 @@ They will be able to post a poll for others to interact with (can be private to 
 
 - Your feed of all the latest polls
 - Pages for each category of poll you select
-- Private polls page 
 - Create a poll page
-- Login Page
+- Login page
+- Create account page 
+- Navbar (partial page)
 
 
 #### External services
