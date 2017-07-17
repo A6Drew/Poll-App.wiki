@@ -23,17 +23,17 @@ Welcome to the Should-I- wiki!
 #### Objective
 [explain the goal of the app]
 
-The goal of this app is to allow friends and family to connect through sharing their opinions with each other. Additionally, this app allows friends and family to collectively agree on their next outing whether it be choosing a movie/restaurant/or next vacation. 
+The goal of this app is to allow people to connect through sharing what they're doing as well as  their opinions with each other. Additionally, this app can be used for friends and family to collectively agree on their next outing.
 
 #### Audience
 [who is this app targeting?]
 
-Teenagers/young adults that want to like to gather other opinions before deciding.
+Teenagers/young adults that want to gather other opinions before deciding.
 
 #### Experience
 [how will your users interact with this app?]
 
-First users will create an account or login. Followed by that they will be greeted with a feed page of all the lasted polls posted by their friends and family. Friends can be added by searching up their phone number. They will be able to vote on each poll and see the results of the poll so far and choose to be notified when the poll ends. On the left will be a nav bar that will give them the option to view polls based on category as well as the option to sign out and create a new poll. If the user choose to create a new poll they will be given the option to post 2-3 options, set an expiration time, category/tags, and post images if they so choose. 
+First users will create an account or login. New users will be prompted to enter their account details as well as choose a last name. Existing users will just log in. Followed by that they will be greeted with a feed page of all the lasted polls posted by people or categories they have followed. They will be able to vote on each poll and see the results of the poll so far and choose to be notified when the poll ends. On the left will be a nav bar that will give them the option to view polls based on category. On the bottom will be a navbar that links to the home, lets you create a poll and view your own profile to see your latest posts as well as log out. If the user choose to create a new poll they will be given the option to post 2-3 options, set an expiration time, category/tags, and post images if they so choose. 
 
 
 [Back to top ^](#)
@@ -47,10 +47,11 @@ First users will create an account or login. Followed by that they will be greet
 
 - Your feed of all the latest polls
 - Pages for each category of poll you select
+- Profile page with all your latest polls and sign out button
 - Create a poll page
 - Login page
 - Create account page 
-- Navbar (partial page)
+- Category Navbar (partial page)
 
 
 #### External services
@@ -79,17 +80,21 @@ None
 #### Week 1
 _planing your app_
 * [goals for the week]
-
+Main storyboard - Have polls from followed users/categories show up on the feed
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-
+Main storyboard
+Login
+Start on creating a poll page
 #### Week 3
 * [goals for the week]
-
+Create a poll page - Poll options/Images/Expiration Time/Tags
+Voting on poll
 #### Week 4
 * [goals for the week, should be finishing all core features]
-
+Ui Improvements 
+If I have time - Profile page
 #### Week 5
 _starting the polish_
 * [goals for the week]
